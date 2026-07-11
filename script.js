@@ -424,17 +424,21 @@ function renderCartModal() {
                         <div style="display: flex; align-items: center; margin-top: 8px; margin-bottom: 5px;">
                             <span class="grey-text" style="margin-right: 15px;">${item.price}</span>
                             
-                            <div style="display: flex; align-items: center; border: 1px solid #e0e0e0; border-radius: 4px; overflow: hidden;">
-                                <button class="btn-flat" style="padding: 0 10px; height: 30px; line-height: 30px;" onclick="decreaseQuantity(${item.id})">
-                                    <i class="material-icons" style="font-size: 1.2rem; line-height: 30px;">remove</i>
-                                </button>
-                                <span style="padding: 0 15px; font-weight: bold; background: #f9f9f9; height: 30px; line-height: 30px; border-left: 1px solid #e0e0e0; border-right: 1px solid #e0e0e0;">
-                                    ${item.quantity}
-                                </span>
-                                <button class="btn-flat" style="padding: 0 10px; height: 30px; line-height: 30px;" onclick="increaseQuantity(${item.id})">
-                                    <i class="material-icons" style="font-size: 1.2rem; line-height: 30px;">add</i>
-                                </button>
-                            </div>
+                            <div style="display: inline-flex; align-items: stretch; border: 1px solid #e0e0e0; border-radius: 4px; overflow: hidden; min-width: 120px;">
+    
+                            <button class="btn-flat" style="margin: 0; padding: 0; width: 40px; display: flex; align-items: center; justify-content: center; cursor: pointer;" onclick="decreaseQuantity(${item.id})">
+                                <i class="material-icons" style="font-size: 1.2rem; margin: 0;">remove</i>
+                            </button>
+                            
+                            <span style="flex-grow: 1; display: flex; align-items: center; justify-content: center; font-weight: bold; background: #f9f9f9; border-left: 1px solid #e0e0e0; border-right: 1px solid #e0e0e0; padding: 8px 15px;">
+                                ${item.quantity}
+                            </span>
+                            
+                            <button class="btn-flat" style="margin: 0; padding: 0; width: 40px; display: flex; align-items: center; justify-content: center; cursor: pointer;" onclick="increaseQuantity(${item.id})">
+                                <i class="material-icons" style="font-size: 1.2rem; margin: 0;">add</i>
+                            </button>
+
+                        </div>
                         </div>
                         <div class="input-field" style="margin-top: 10px; margin-bottom: 0;">
                             <i class="material-icons prefix" style="font-size: 1.2rem; top: 10px;">edit_note</i>
