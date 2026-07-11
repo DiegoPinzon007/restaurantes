@@ -30,6 +30,23 @@
     max-height: 85% !important; 
 }
 
+/* Estilo inicial para los botones sin color */
+.btn-tipo-pedido {
+    width: 100%;
+    border-radius: 8px;
+    height: 50px;
+    border: 1px solid #e0e0e0; /* Un borde gris sutil */
+    background-color: transparent;
+    color: #333;
+}
+
+/* Estilo cuando el botón recibe clic */
+.btn-seleccionado {
+    background-color: #e3f2fd !important; /* Un azul muy claro */
+    border-color: #2196f3 !important; /* Borde azul para resaltar */
+    color: #0d47a1 !important; /* Texto más oscuro */
+}
+
 /* ================= COMPORTAMIENTO GENERAL ================= */
 html {
     scroll-behavior: smooth; /* Hace que los clics en el menú se deslicen suavemente */

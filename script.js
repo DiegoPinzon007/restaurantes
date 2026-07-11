@@ -742,40 +742,41 @@ function updateItemNote(dishId, noteValue) {
 let currentOrderType = ''; 
 
 // NUEVO: Función para alternar entre formularios con validación de monto mínimo
-function toggleOrderType(type) {
-    // 1. Calculamos el total actual del carrito
-    let currentTotal = 0;
-    cart.forEach(item => {
-        currentTotal += (item.priceNum * item.quantity);
-    });
-
-    // 2. Validación de negocio: Monto mínimo para domicilios
-    if (type === 'domicilio' && currentTotal < 10000) {
-        M.toast({ 
-            html: '<i class="material-icons left">error_outline</i> El pedido mínimo para domicilio es de $10.000', 
-            classes: 'red darken-1 rounded',
-            displayLength: 4000
-        });
-        return; // Detenemos la función aquí, no mostramos el formulario
-    }
-
-    // 3. Si pasa la validación (o si es local), continuamos con el flujo normal
-    currentOrderType = type;
+function toggleOrderType(tipo) {
+    // 1. Obtener los elementos del DOM
     const formLocal = document.getElementById('form-local');
     const formDomicilio = document.getElementById('form-domicilio');
-    const btnConfirm = document.getElementById('btn-confirm-order');
+    const btnLocal = document.getElementById('btn-local');
+    const btnDomicilio = document.getElementById('btn-domicilio');
 
-    if (type === 'local') {
+    // 2. Reiniciar todo (Ocultar formularios y quitar color a los botones)
+    formLocal.style.display = 'none';
+    formDomicilio.style.display = 'none';
+    btnLocal.classList.remove('btn-seleccionado');
+    btnDomicilio.classList.remove('btn-seleccionado');
+
+    // 3. Activar el formulario y el botón correspondiente
+    let formActivo = null;
+
+    if (tipo === 'local') {
         formLocal.style.display = 'block';
-        formDomicilio.style.display = 'none';
-    } else if (type === 'domicilio') {
-        formLocal.style.display = 'none';
+        btnLocal.classList.add('btn-seleccionado');
+        formActivo = formLocal;
+    } else if (tipo === 'domicilio') {
         formDomicilio.style.display = 'block';
+        btnDomicilio.classList.add('btn-seleccionado');
+        formActivo = formDomicilio;
     }
 
-    // Como los Selects de Materialize estaban ocultos, hay que re-inicializarlos al mostrarlos
-    M.FormSelect.init(document.querySelectorAll('select'));
-    
-    // Habilitar el botón de WhatsApp porque ya seleccionó un método válido
-    btnConfirm.classList.remove('disabled');
+    // 4. Hacer el scroll suave hacia el formulario que acaba de aparecer
+    if (formActivo) {
+        /* Usamos un pequeño setTimeout porque al cambiar de 'display: none' a 'block', 
+           el navegador necesita un milisegundo para renderizar la altura antes de hacer el scroll */
+        setTimeout(() => {
+            formActivo.scrollIntoView({ 
+                behavior: 'smooth', 
+                block: 'start' 
+            });
+        }, 100);
+    }
 }
