@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Auténtico | Restaurante</title>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="icono.svg">
+</head>
+
+<body>
+
+    <div class="navbar-fixed">
+        <nav class="custom-navbar">
+            <div class="nav-wrapper container">
+                <!-- Logo -->
+                <a href="#inicio" class="brand-logo white-text left" style="font-size: 1.4rem;">
+                    <i class="material-icons" style="color: var(--brand-color);">restaurant_menu</i>Sabor Auténtico
+                </a>
+
+                <!-- Menú móvil (Hamburguesa) -->
+                <a href="#" data-target="mobile-demo" class="sidenav-trigger right">
+                    <i class="material-icons" style="color: var(--brand-color);">menu</i>
+                </a>
+
+                <!-- CARRITO DE COMPRAS (Siempre visible en desktop y móvil) -->
+                <ul class="right">
+                    <li>
+                        <a href="#cart-modal" class="white-text modal-trigger cart-icon-wrapper" style="padding: 0 10px;">
+                            <i class="material-icons brand-icon" style="display: inline-flex; vertical-align: middle; margin-right: 0;">shopping_cart</i>
+                            <span id="cart-badge" class="new badge cart-badge-custom" data-badge-caption="" style="margin-left: 0;">0</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- Enlaces de escritorio (Ocultos en móvil) -->
+                <ul class="right hide-on-med-and-down custom-nav-links">
+                    <li><a href="#inicio" class="white-text">Inicio</a></li>
+                    <li><a href="#nosotros" class="white-text">Nosotros</a></li>
+                    <li><a href="#menu" class="white-text">Menú</a></li>
+                    <li><a href="#galeria" class="white-text">Galería</a></li>
+                    <!-- <li><a href="#eventos" class="white-text">Eventos y Promociones</a></li>
+                    <li><a href="#ubicacion" class="white-text">Ubicación</a></li>
+                    <li><a href="#redes" class="white-text">Redes Sociales</a></li> -->
+                    <li><a href="#reservas" class="white-text">Reservas</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+   <ul class="sidenav custom-sidenav" id="mobile-demo">
+        <li>
+            <div class="brand-text center-align" style="display:block; padding: 30px 20px; font-size: 1.8rem; font-weight: bold; letter-spacing: 1px;">
+                Sabor Auténtico
+            </div>
+        </li>
+        <li>
+            <div class="divider custom-divider"></div>
+        </li>
+        <li><a href="#inicio" class="white-text"><i class="material-icons brand-icon">home</i>Inicio</a></li>
+        <li><a href="#nosotros" class="white-text"><i class="material-icons brand-icon">info</i>Nosotros</a></li>
+        <li><a href="#menu" class="white-text"><i class="material-icons brand-icon">restaurant</i>Menú</a></li>
+        <li><a href="#galeria" class="white-text"><i class="material-icons brand-icon">photo_library</i>Galería</a></li>
+        <li><a href="#eventos" class="white-text"><i class="material-icons brand-icon">celebration</i>Eventos y Promociones</a></li>
+        <li><a href="#ubicacion" class="white-text"><i class="material-icons brand-icon">place</i>Ubicación</a></li>
+        <li><a href="#reservas" class="white-text"><i class="material-icons brand-icon">event_seat</i>Reservas</a></li>
+        <li><a href="#redes" class="white-text"><i class="material-icons brand-icon">share</i>Redes Sociales</a></li>
+    </ul>
+
+    <section id="inicio" class="slider fullscreen-slider">
+        <ul class="slides">
+            <li>
+                <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80"
+                    alt="Plato 1">
+                <div class="caption center-align">
+                    <h1 class="text-shadow">Arte Culinario</h1>
+                    <h3 class="light grey-text text-lighten-3 text-shadow">Descubre sabores que despertarán tus
+                        sentidos.</h3>
+                    <br>
+                    <a href="#menu" class="btn-large bg-brand waves-effect waves-light">Ver el Menú</a>
+                </div>
+            </li>
+            <li>
+                <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80"
+                    alt="Plato 2">
+                <div class="caption left-align">
+                    <h2 class="text-shadow">Ambiente Exclusivo</h2>
+                    <h3 class="light grey-text text-lighten-3 text-shadow">El lugar perfecto para tus momentos
+                        especiales.</h3>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section id="nosotros" class="section container scrollspy">
+        <div class="row valign-wrapper flex-wrap">
+            <div class="col s12 m6">
+                <h2 class="brand-text">Nuestra Historia</h2>
+                <p class="flow-text">Desde 2010, Sabor Auténtico ha buscado revolucionar la gastronomía local fusionando
+                    recetas tradicionales con técnicas de vanguardia. Cada plato cuenta una historia, cada ingrediente
+                    es seleccionado con amor.</p>
+                <ul class="collection z-depth-1 border-none">
+                    <li class="collection-item"><i class="material-icons brand-text left">eco</i> Ingredientes 100%
+                        orgánicos</li>
+                    <li class="collection-item"><i class="material-icons brand-text left">star</i> Chefs galardonados
+                        internacionalmente</li>
+                    <li class="collection-item"><i class="material-icons brand-text left">local_bar</i> Coctelería de
+                        autor</li>
+                </ul>
+            </div>
+            <div class="col s12 m6">
+                <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                    alt="Chef cocinando" class="responsive-img rounded-img z-depth-3">
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section grey lighten-4 scrollspy">
+        <div class="container">
+            <h2 class="center-align brand-text">Descubre Nuestro Menú</h2>
+            
+            <div class="row" style="margin-bottom: 0;">
+                <div class="input-field col s12 m8 offset-m2 l6 offset-l3">
+                    <i class="material-icons prefix brand-text">search</i>
+                    <input id="search-menu" type="text" placeholder="Ej: Hamburguesa, Salmón, Limonada...">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col s12">
+                    <ul class="tabs grey lighten-4 transparent-tabs">
+                        <li class="tab col s3 m3 l3"><a class="active" href="#entradas" onclick="renderMenu('Entradas')">Entradas</a></li>
+                        <li class="tab col s3 m3 l3"><a href="#fuertes" onclick="renderMenu('Platos Fuertes')">Platos Fuertes</a></li>
+                        <li class="tab col s3 m3 l3"><a href="#postres" onclick="renderMenu('Postres')">Postres</a></li>
+                        <li class="tab col s3 m3 l3"><a href="#Bebidas" onclick="renderMenu('Bebidas')">Bebidas</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col s12">
+                    <div class="carousel-wrapper" style="margin-top: 30px; padding: 15px 0;">
+                        <button class="carousel-btn prev-btn-menu" aria-label="Anterior">❮</button>
+                        <div id="dynamic-menu-container" class="carousel-track"></div>
+                        <button class="carousel-btn next-btn-menu" aria-label="Siguiente">❯</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="section container scrollspy">
+        <h3 class="center-align brand-text">Galería</h3>
+
+        <p class="center-align flow-text grey-text text-darken-1">
+            Explora nuestros momentos más memorables: desde la exquisita presentación de nuestros platillos hasta celebraciones exclusivas, eventos privados y cálidos encuentros familiares.
+        </p>
+        
+        <div class="carousel-wrapper">
+            <button class="carousel-btn prev-btn" aria-label="Anterior">❮</button>
+
+            <div class="carousel-track" id="gallery-track">
+                <div class="carousel-item">
+                    <img class="responsive-img z-depth-2"
+                        src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Comida 2">
+                </div>
+                <div class="carousel-item">
+                    <img class="responsive-img z-depth-2"
+                        src="https://images.unsplash.com/photo-1493770348161-369560ae357d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Comida 3">
+                </div>
+                <div class="carousel-item">
+                    <img class="responsive-img z-depth-2"
+                        src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Comida 2">
+                </div>
+                <div class="carousel-item">
+                    <img class="responsive-img z-depth-2"
+                        src="https://images.unsplash.com/photo-1493770348161-369560ae357d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Comida 3">
+                </div>
+                </div>
+
+            <button class="carousel-btn next-btn" aria-label="Siguiente">❯</button>
+        </div>
+    </section>
+
+    <section id="eventos" class="section bg-brand white-text">
+        <div class="container">
+            <h3 class="center-align">Eventos y Promociones</h3>
+            <div class="carousel carousel-slider center" id="promo-carousel">
+
+                <div class="carousel-item white-text" href="#one!">
+                    <h2>Noches de Jazz en Vivo 🎷</h2>
+                    <p class="flow-text">Disfruta de la mejor música en vivo todos los viernes y sábados mientras
+                        degustas nuestra coctelería de autor.</p>
+                    <!-- <a href="#reservas" class="btn white black-text waves-effect waves-light" style="margin-top: 20px;">Reservar Mesa</a> -->
+                </div>
+
+                <div class="carousel-item white-text" href="#two!">
+                    <h2>Happy Hour Exclusivo 🍹</h2>
+                    <p class="flow-text">2x1 en toda nuestra carta de cócteles clásicos y margaritas.</p>
+                    <p style="font-size: 1.2rem;">De martes a jueves de 5:00 PM a 8:00 PM.</p>
+                </div>
+
+                <div class="carousel-item white-text" href="#three!">
+                    <h2>Brunch Dominical Familiar 🥞</h2>
+                    <p class="flow-text">Termina tu semana de la mejor manera con nuestro menú especial, mimosas
+                        ilimitadas y postres exclusivos.</p>
+                    <p style="font-size: 1.2rem;">Todos los domingos desde las 10:00 AM.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="ubicacion" class="section container scrollspy">
+        <h2 class="center-align brand-text">Encuéntranos</h2>
+        <div class="row valign-wrapper flex-wrap">
+            
+            <div class="col s12 m5">
+                <p class="flow-text grey-text text-darken-1">
+                    Visítanos y vive la experiencia Sabor Auténtico. Estamos ubicados en el corazón gastronómico de la ciudad.
+                </p>
+                <ul class="collection z-depth-1 border-none" style="border-radius: 8px;">
+                    <li class="collection-item avatar">
+                        <i class="material-icons circle bg-brand">location_on</i>
+                        <span class="title font-weight-bold">Dirección</span>
+                        <p class="grey-text">Tranv 78 f bis 45sur - 72 <br>Bogotá, Colombia</p>
+                    </li>
+                    <li class="collection-item avatar">
+                        <i class="material-icons circle bg-brand">access_time</i>
+                        <span class="title font-weight-bold">Horarios de Atención</span>
+                        <p class="grey-text">Lun - Vie: 05:00 PM - 08:00 PM<br>Sáb - Dom: 08:00 AM - 12:00 M</p>
+                    </li>
+                    <li class="collection-item avatar">
+                        <i class="material-icons circle bg-brand">phone</i>
+                        <span class="title font-weight-bold">Contacto</span>
+                        <p class="grey-text">+57 300 231 1877</p>
+                        <p class="grey-text">Gerente: Diego Pinzón</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="col s12 m7">
+                <div class="map-container z-depth-3">
+                    <!-- SIEMPRE TOCA BUSCAR LA DIRECCION DESDE LA WEB -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.8926066743775!2d-74.1665146894426!3d4.61323579534211!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9e8c1a1797af%3A0xfc8122edff6ec1ba!2sConjunto%20Residencial%20El%20Ed%C3%A9n!5e0!3m2!1ses!2sco!4v1783636990031!5m2!1ses!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SECCIÓN DE RESERVAS ================= -->
+    <section id="reservas" class="section scrollspy bg-brand white-text">
+        <h3 class="center-align">Reserva tu Mesa</h3>
+        <div class="row">
+            <form class="col s12 m10 offset-m1 l8 offset-l2 card-panel z-depth-3" id="reservation-form" style="padding: 30px; border-radius: 12px;">
+                
+                <div class="row">
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix brand-text">account_circle</i>
+                        <input id="res-name" type="text" class="validate" required>
+                        <label for="res-name">Nombre Completo</label>
+                    </div>
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix brand-text">phone</i>
+                        <input id="res-phone" type="tel" class="validate" required>
+                        <label for="res-phone">Celular</label>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix brand-text">group</i>
+                        <select id="res-guests" required>
+                            <option value="" disabled selected>Selecciona cantidad</option>
+                            <option value="1 a 2">1 a 2 personas</option>
+                            <option value="3 a 5">3 a 5 personas</option>
+                            <option value="6 a 10">6 a 10 personas</option>
+                            <option value="Más de 10">Más de 10 personas (Sujeto a validación)</option>
+                        </select>
+                        <label>Número de personas</label>
+                    </div>
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix brand-text">celebration</i>
+                        <select id="res-event" required>
+                            <option value="" disabled selected>¿Qué celebramos?</option>
+                            <option value="Cena normal">Cena / Almuerzo normal</option>
+                            <option value="Cumpleaños">Cumpleaños</option>
+                            <option value="Cena romántica">Cena romántica</option>
+                            <option value="Reunión de negocios">Reunión de negocios</option>
+                            <option value="Evento familiar">Evento familiar</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                        <label>Tipo de evento</label>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix brand-text">event</i>
+                        <input type="text" class="datepicker" id="res-date" required>
+                        <label for="res-date">Fecha de la reserva</label>
+                    </div>
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix brand-text">access_time</i>
+                        <input type="text" class="timepicker" id="res-time" required>
+                        <label for="res-time">Hora</label>
+                    </div>
+                </div>
+
+                <div class="row center-align" style="margin-top: 20px;">
+                    <button class="btn-large waves-effect waves-light bg-brand" type="submit" id="btn-reserve" style="width: 100%; border-radius: 8px;">
+                        RESERVAR MESA <i class="material-icons right white-text">send</i>
+                    </button>
+                </div>
+                
+            </form>
+        </div>
+    </section>
+
+    <div class="fixed-action-btn">
+        <a href="#inicio" class="btn-floating btn-large bg-brand pulse tooltipped" data-position="left" data-tooltip="Ir arriba">
+            <i class="large material-icons">arrow_upward</i>
+        </a>
+    </div>
+
+    <footer class="page-footer grey darken-4" style="padding-top: 40px;">
+        <div class="container">
+            <div class="row">
+                
+                <div class="col s12 m6 l6">
+                    <h5 class="brand-text font-weight-bold" style="margin-bottom: 20px;">Sabor Auténtico</h5>
+                    <p class="grey-text text-lighten-1" style="line-height: 1.8; font-size: 1.1rem;">
+                        Donde la tradición y la innovación se sientan en la misma mesa. <br>
+                        Síguenos en nuestras redes sociales para enterarte de nuestros eventos exclusivos y nuevos platillos.
+                    </p>
+                </div>
+                
+                <div  id="redes" class="col s12 m6 l4 offset-l2">
+                    <h5 class="brand-text" style="margin-bottom: 20px;">Síguenos en Redes Sociales</h5>
+                    
+                    <ul class="social-inline">
+                        <li>
+                            <a href="TU_ENLACE_A_FACEBOOK" target="_blank" title="Síguenos en Facebook" class="social-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="#1877F2" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="TU_ENLACE_A_INSTAGRAM" target="_blank" title="Síguenos en Instagram" class="social-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="ig-grad" x1="2" y1="22" x2="22" y2="2">
+                                            <stop offset="0%" stop-color="#f09433" />
+                                            <stop offset="25%" stop-color="#e6683c" />
+                                            <stop offset="50%" stop-color="#dc2743" />
+                                            <stop offset="75%" stop-color="#cc2366" />
+                                            <stop offset="100%" stop-color="#bc1888" />
+                                        </linearGradient>
+                                    </defs>
+                                    <path fill="url(#ig-grad)" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm3.98-10.98a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="TU_ENLACE_A_TIKTOK" target="_blank" title="Síguenos en TikTok" class="social-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.12-3.44-3.37-3.4-5.74.06-2.06.96-4.04 2.54-5.33 1.55-1.23 3.65-1.67 5.56-1.18v4.06c-1.31-.24-2.73-.08-3.79.82-.9.73-1.33 1.94-1.07 3.06.31 1.34 1.59 2.37 2.99 2.45 1.41.07 2.83-.56 3.61-1.69.58-.81.87-1.84.84-2.86v-16.5h3.99z" 
+                                          fill="#ffffff" 
+                                          style="filter: drop-shadow(1.5px 1.5px 0px #EE1D52) drop-shadow(-1.5px -1.5px 0px #69C9D0);" />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-copyright black" style="border-top: 1px solid #333;">
+            <div class="container center-align grey-text text-darken-1">
+                © 2026 Restaurante Sabor Auténtico. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Estructura del Modal del Carrito -->
+    <div id="cart-modal" class="modal modal-fixed-footer">
+        <div class="modal-content">
+            <h4 class="brand-text">Tu Pedido</h4>
+            
+            <ul id="cart-items" class="collection">
+                </ul>
+            
+            <h5 class="right-align">Total: <span id="cart-total" class="brand-text font-weight-bold">$0.00</span></h5>
+
+            <div id="checkout-form" class="row" style="margin-top: 30px; display: none;">
+                
+                <div class="col s12 center-align" style="margin-bottom: 20px;">
+                    <p class="grey-text" style="font-size: 1.1rem;">¿Cómo deseas recibir tu pedido?</p>
+                </div>
+                
+                <div class="col s6">
+                    <button class="btn waves-effect waves-light bg-brand" onclick="toggleOrderType('local')" style="width: 100%; border-radius: 8px; height: 50px;">
+                        <i class="material-icons left">store</i>En local
+                    </button>
+                </div>
+                <div class="col s6">
+                    <button class="btn waves-effect waves-light grey darken-3" onclick="toggleOrderType('domicilio')" style="width: 100%; border-radius: 8px; height: 50px;">
+                        <i class="material-icons left">two_wheeler</i>Domicilio
+                    </button>
+                </div>
+
+                <div id="form-local" class="col s12" style="margin-top: 25px; display: none;">
+                    <h6 class="brand-text" style="margin-bottom: 15px;">Datos de tu mesa</h6>
+                    
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">table_restaurant</i>
+                        <select id="local-table">
+                            <option value="" disabled selected>Selecciona tu mesa</option>
+                            <option value="Mesa 1">Mesa 1</option>
+                            <option value="Mesa 2">Mesa 2</option>
+                            <option value="Mesa 3">Mesa 3</option>
+                            <option value="Mesa 4">Mesa 4</option>
+                            <option value="Mesa 5">Mesa 5</option>
+                        </select>
+                        <label>Número de Mesa</label>
+                    </div>
+                    
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">payments</i>
+                        <select id="local-payment">
+                            <option value="" disabled selected>¿Cómo vas a pagar?</option>
+                            <option value="Efectivo">Efectivo</option>
+                            <option value="Transferencia">Transferencia</option>
+                        </select>
+                        <label>Método de pago</label>
+                    </div>
+                    
+                    <div class="input-field col s12">
+                        <i class="material-icons prefix">person</i>
+                        <input id="local-name" type="text" class="validate">
+                        <label for="local-name">Tu Nombre (Obligatorio)</label>
+                    </div>
+                </div>
+
+                <div id="form-domicilio" class="col s12" style="margin-top: 25px; display: none;">
+                    
+                    <div class="card-panel red lighten-5 red-text text-darken-4" style="padding: 12px; border-radius: 8px; margin-bottom: 20px;">
+                        <i class="material-icons left">info</i> <b>Nota:</b> Para domicilios, el pago es <b>Solo Transferencia</b>.
+                    </div>
+                    
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">person</i>
+                        <input id="domicilio-name" type="text" class="validate">
+                        <label for="domicilio-name">Nombre Completo (Obligatorio)</label>
+                    </div>
+                    
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">location_on</i>
+                        <input id="domicilio-address" type="text" class="validate">
+                        <label for="domicilio-address">Dirección (Obligatorio)</label>
+                    </div>
+                    
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">phone</i>
+                        <input id="domicilio-phone1" type="tel" class="validate">
+                        <label for="domicilio-phone1">Celular 1 (Obligatorio)</label>
+                    </div>
+                    
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">phone_android</i>
+                        <input id="domicilio-phone2" type="tel">
+                        <label for="domicilio-phone2">Celular 2 (Opcional)</label>
+                    </div>
+                    
+                    <div class="input-field col s12">
+                        <i class="material-icons prefix">edit_location</i>
+                        <textarea id="domicilio-references" class="materialize-textarea"></textarea>
+                        <label for="domicilio-references">Nota Adicional (Opcional)</label>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="modal-footer">
+            <a href="#!" class="modal-close waves-effect waves-red btn-flat">Seguir Comprando</a>
+            <a href="#!" id="btn-confirm-order" class="waves-effect waves-light btn bg-brand disabled" onclick="sendOrderToWhatsApp()">Enviar a WhatsApp <i class="material-icons right">send</i></a>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
